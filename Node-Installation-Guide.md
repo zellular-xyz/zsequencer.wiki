@@ -3,8 +3,8 @@
 Follow [these instructions](https://docs.eigenlayer.xyz/eigenlayer/operator-guides/operator-installation#install-cli-using-binary) to install the `eigenlayer` cli to generate the `BLS` and `ECDSA` key files for your node:
 
 ```bash
-eigenlayer operator keys create --key-type ecdsa zellular-ecdsa-key
-eigenlayer operator keys create --key-type bls zellular-bls-key
+eigenlayer operator keys create --key-type ecdsa zellular
+eigenlayer operator keys create --key-type bls zellular
 ```
 
 ### Install Dependencies
@@ -46,9 +46,9 @@ cp .env.example .env
 Then modify the `.env` file with the appropriate parameters:
 
 ```
-ZSEQUENCER_BLS_KEY_FILE=~/.eigenlayer/operator_keys/key1.ecdsa.key.json
+ZSEQUENCER_BLS_KEY_FILE=~/.eigenlayer/operator_keys/zellular.ecdsa.key.json
 ZSEQUENCER_BLS_KEY_PASSWORD=[your password for ecdsa key file]
-ZSEQUENCER_ECDSA_KEY_FILE=~/.eigenlayer/operator_keys/key2.bls.key.json
+ZSEQUENCER_ECDSA_KEY_FILE=~/.eigenlayer/operator_keys/zellular.bls.key.json
 ZSEQUENCER_ECDSA_KEY_PASSWORD=[your password for bls key file]
 ```
 
