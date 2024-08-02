@@ -11,8 +11,8 @@ Follow [these instructions](https://docs.docker.com/engine/install/#server) to i
 Follow [these instructions](https://docs.eigenlayer.xyz/eigenlayer/operator-guides/operator-installation#install-cli-using-binary) to install the `eigenlayer` cli to generate the `BLS` and `ECDSA` key files for your node:
 
 ```bash
-eigenlayer operator keys create --key-type ecdsa zellular-ecdsa-key
-eigenlayer operator keys create --key-type bls zellular-bls-key
+eigenlayer operator keys create --key-type ecdsa zellular
+eigenlayer operator keys create --key-type bls zellular
 ```
 
 ### Get docker-compose.yml
