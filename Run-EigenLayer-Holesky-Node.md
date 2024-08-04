@@ -15,6 +15,10 @@ eigenlayer operator keys create --key-type ecdsa zellular
 eigenlayer operator keys create --key-type bls zellular
 ```
 
+### Register the Operator
+
+Follow the [EigenLayer Operator Guide](https://docs.eigenlayer.xyz/eigenlayer/operator-guides/operator-installation#fund-ecdsa-wallet) to fund the ECDSA wallet and register as an operator on EigenLayer core contracts. 
+
 ### Get docker-compose.yml
 
 ```bash
