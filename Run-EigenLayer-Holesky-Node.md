@@ -16,8 +16,9 @@ eigenlayer operator keys create --key-type bls zellular
 ```
 
 ### Register the Operator
+Follow the [EigenLayer Operator Guide](https://docs.eigenlayer.xyz/eigenlayer/operator-guides/operator-installation#fund-ecdsa-wallet) to fund your ECDSA wallet and register as an operator on EigenLayer core contracts.
 
-Follow the [EigenLayer Operator Guide](https://docs.eigenlayer.xyz/eigenlayer/operator-guides/operator-installation#fund-ecdsa-wallet) to fund the ECDSA wallet and register as an operator on EigenLayer core contracts. 
+Zellular Holesky testnet operators need at least 1 Lido Staked Ether (stETH) delegated to them. Obtain Holesky testnet ethers from the [available faucets](https://docs.eigenlayer.xyz/eigenlayer/restaking-guides/restaking-user-guide/testnet/obtaining-testnet-eth-and-liquid-staking-tokens-lsts#obtain-holesky-eth-aka-holeth-via-a-faucet). Use the [Lido testnet staking dashboard](https://stake-holesky.testnet.fi/) to stake these ethers and receive Lido staking tokens. Restake these tokens on the [EigenLayer Holesky dashboard](https://holesky.eigenlayer.xyz/restake/stETH) and delegate them to your operator.
 
 ### Get docker-compose.yml
 
@@ -41,10 +42,13 @@ ZSEQUENCER_BLS_KEY_FILE=~/.eigenlayer/operator_keys/zellular.ecdsa.key.json
 ZSEQUENCER_BLS_KEY_PASSWORD=[your password for ecdsa key file]
 ZSEQUENCER_ECDSA_KEY_FILE=~/.eigenlayer/operator_keys/zellular.bls.key.json
 ZSEQUENCER_ECDSA_KEY_PASSWORD=[your password for bls key file]
+ZSEQUENCER_REGISTER_SOCKET=[htttp://server-ip:port]
 ```
 
 > [!NOTE] 
-> The only required variables to set are the path to BLS & ECDSA key files and their passwords.
+> The only required variables to set are:
+> - path to BLS & ECDSA key files and their passwords
+> - socket URL for registering the operator with Zellular AVS on EigenLayer 
 
 ### Run the Node
 ```
