@@ -54,3 +54,7 @@ ZSEQUENCER_REGISTER_SOCKET=[htttp://server-ip:port]
 ```
 docker compose up -d
 ```
+
+> [!Note]
+> Join our Telegram group for the latest updates and support: https://t.me/+bq5qNf_21UBlOWFk 
+ 
