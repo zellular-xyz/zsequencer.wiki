@@ -38,10 +38,10 @@ curl -o .env https://raw.githubusercontent.com/zellular-xyz/zsequencer/main/.env
 Then modify the `.env` file with the appropriate parameters:
 
 ```
-ZSEQUENCER_BLS_KEY_FILE=~/.eigenlayer/operator_keys/zellular.ecdsa.key.json
-ZSEQUENCER_BLS_KEY_PASSWORD=[your password for ecdsa key file]
-ZSEQUENCER_ECDSA_KEY_FILE=~/.eigenlayer/operator_keys/zellular.bls.key.json
-ZSEQUENCER_ECDSA_KEY_PASSWORD=[your password for bls key file]
+ZSEQUENCER_BLS_KEY_FILE=~/.eigenlayer/operator_keys/zellular.bls.key.json
+ZSEQUENCER_BLS_KEY_PASSWORD=[your password for bls key file]
+ZSEQUENCER_ECDSA_KEY_FILE=~/.eigenlayer/operator_keys/zellular.ecdsa.key.json
+ZSEQUENCER_ECDSA_KEY_PASSWORD=[your password for ecdsa key file]
 ZSEQUENCER_REGISTER_SOCKET=[htttp://server-ip:port]
 ```
 
