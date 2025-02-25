@@ -51,7 +51,11 @@ ZSEQUENCER_REGISTER_SOCKET=[htttp://server-ip:port]
 > - socket URL for registering the operator with Zellular AVS on EigenLayer 
 
 ### Run the Node
+For the first time you need to create a network named `zsequencer_net` using:
+```
+docker network create zsequencer_net
+```
+Then you can run the node using:
 ```
 docker compose up -d
 ```
- 
