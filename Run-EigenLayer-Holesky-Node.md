@@ -25,14 +25,14 @@ Zellular Holesky testnet operators need at least 1 Lido Staked Ether (stETH) del
 ```bash
 mkdir zsequencer
 cd zsequencer
-curl -o docker-compose.yml https://raw.githubusercontent.com/zellular-xyz/zsequencer/main/docker-compose-pull.yml
+curl -o docker-compose.yml https://raw.githubusercontent.com/zellular-xyz/zsequencer/refs/heads/main/docker-compose-local.yml
 ```
 
 ### Setup Environment
 Fetch the `.env.example` and save that as `.env` using the following command:
 
 ```bash
-curl -o .env https://raw.githubusercontent.com/zellular-xyz/zsequencer/main/.env.example
+curl -o .env https://raw.githubusercontent.com/zellular-xyz/zsequencer/refs/heads/main/.env.example
 ```
 
 Then modify the `.env` file with the appropriate parameters:
