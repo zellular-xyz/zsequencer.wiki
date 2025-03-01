@@ -25,7 +25,7 @@ Zellular Holesky testnet operators need at least 1 Lido Staked Ether (stETH) del
 ```bash
 mkdir zsequencer
 cd zsequencer
-curl -o docker-compose.yml https://raw.githubusercontent.com/zellular-xyz/zsequencer/refs/heads/main/docker-compose-local.yml
+curl -o docker-compose.yml https://raw.githubusercontent.com/zellular-xyz/zsequencer/refs/heads/main/docker-compose-pull.yml
 ```
 
 ### Setup Environment
